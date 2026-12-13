@@ -4,7 +4,7 @@
 ## About me :sunglasses:
 Ciao, sono Alberto ronchetti
 appassionato di tecnologia e del mondo open source 🐧. 
-
+</br> [star](https://albertocode0.github.io/)
 </br></br>
 Nel mio tempo libero, mi dedico all'esplorazione di nuove conoscenze(hack,reti,HW,SW),  sperimentando o assemblando nuovi componenti.
 </br></br>
